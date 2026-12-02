@@ -1,0 +1,102 @@
+title,description,role_family,is_ai_ml,seniority
+Software Engineer,Build backend services in Go and Python. 3+ years of experience required.,Software Engineer,0,mid
+Senior Software Engineer - Fullstack,5+ years of experience building web apps in React and TypeScript.,Software Engineer,0,senior
+"Staff Software Engineer, Billing Platform",Lead design of our billing systems.,Software Engineer,0,staff+
+Machine Learning Engineer,Train and deploy deep learning models with PyTorch.,ML Engineer,1,mid
+"Senior Machine Learning Engineer, Ranking",Build recommendation and ranking models. 6+ years of experience.,ML Engineer,1,senior
+AI Engineer,Build LLM-powered agents and RAG pipelines for customers.,AI Engineer,1,mid
+"Applied AI Engineer, Enterprise",Work with customers to deploy LLMs.,AI Engineer,1,mid
+Generative AI Engineer - Intern,Summer internship working on LLM applications.,AI Engineer,1,intern
+"Research Scientist, Reinforcement Learning",Research RL methods for large language models.,Research Scientist,1,mid
+"Research Engineer, Pretraining",Scale pretraining runs across thousands of GPUs.,Research Scientist,1,mid
+"Researcher, Multimodal Safety",Research safety of multimodal models.,Research Scientist,1,mid
+Applied Scientist II,Apply machine learning to supply chain problems.,Research Scientist,1,mid
+Data Scientist,Build statistical models and run A/B tests. 2+ years of experience.,Data Scientist,1,junior
+"Senior Data Scientist, Growth",Experimentation and causal inference.,Data Scientist,1,senior
+Data Engineer,Build ETL pipelines with Spark and Airflow. 3-5 years of experience.,Data Engineer,0,mid
+Analytics Engineer,Model data with dbt and Snowflake.,Data Engineer,0,mid
+Senior Data Engineer - Platform,"Kafka, Spark, data lake.",Data Engineer,0,senior
+Data Analyst,SQL dashboards in Tableau. 1-3 years of experience.,Data Analyst,0,junior
+Business Analyst - Lending,Analyse loan portfolio data in Excel and SQL.,Data Analyst,0,mid
+Site Reliability Engineer,"Kubernetes, Terraform, on-call.",DevOps / SRE / Infra,0,mid
+Senior DevOps Engineer,CI/CD pipelines and AWS infrastructure.,DevOps / SRE / Infra,0,senior
+"Platform Engineer, Compute",Operate GPU clusters.,DevOps / SRE / Infra,0,mid
+"Security Engineer, Detection & Response",Threat detection and incident response.,Security Engineer,0,mid
+Application Security Engineer,Secure code review and pentesting.,Security Engineer,0,mid
+SDET II,Test automation in Java.,QA / Test Engineer,0,mid
+QA Engineer,Manual and automated testing.,QA / Test Engineer,0,mid
+"Engineering Manager, Inference",Manage the team that serves our models.,Engineering Manager,1,senior
+Director of Engineering,Lead multiple engineering teams.,Engineering Manager,0,staff+
+Solutions Architect,Help customers design cloud architectures.,Solutions / Forward Deployed Engineer,0,mid
+Forward Deployed Engineer,Embed with customers to ship AI solutions.,Solutions / Forward Deployed Engineer,1,mid
+Sales Engineer,Technical pre-sales for our database.,Solutions / Forward Deployed Engineer,0,mid
+Customer Engineer,Support enterprise customers technically.,Solutions / Forward Deployed Engineer,0,mid
+Developer Advocate,Create content and talks for developers.,Solutions / Forward Deployed Engineer,0,mid
+ASIC Design Engineer,RTL design and verification.,Hardware / Embedded Engineer,0,mid
+Firmware Engineer,Embedded C for our devices.,Hardware / Embedded Engineer,0,mid
+Senior Physical Design Engineer,Timing closure for GPUs.,Hardware / Embedded Engineer,0,senior
+"Product Manager, API",Own our developer platform roadmap.,Product Manager,0,mid
+Senior Product Manager - Payments,Lead payments product.,Product Manager,0,senior
+Technical Program Manager,Run cross-team infrastructure programs.,Product Manager,0,mid
+Product Designer,Design end-to-end product experiences.,Design,0,mid
+Senior UX Researcher,Run user studies.,Design,0,senior
+Enterprise Account Executive,Close new enterprise deals.,Sales,0,mid
+"Account Executive, Mid-Market",Own a sales quota.,Sales,0,mid
+Business Development Representative,Generate pipeline through outbound.,Sales,0,mid
+Customer Success Manager,Drive adoption and renewals.,Sales,0,mid
+"Head of Sales, India",Build the India sales team.,Sales,0,staff+
+Product Marketing Manager,Launch new products.,Marketing / Comms,0,mid
+Growth Marketing Lead,Run paid acquisition.,Marketing / Comms,0,senior
+Communications Manager,Media relations and PR.,Marketing / Comms,0,mid
+Technical Recruiter,Hire engineers.,Recruiting / People,0,mid
+People Partner,Support employees and managers.,Recruiting / People,0,mid
+Senior Accountant,Month-end close.,Finance,0,senior
+FP&A Manager,Forecasting and budgeting.,Finance,0,senior
+Product Counsel,Advise on product legal issues.,Legal,0,mid
+Compliance Manager,Regulatory compliance for payments.,Legal,0,senior
+"Software Engineer, New Grad",For recent graduates. No prior experience required.,Software Engineer,0,fresher
+Software Development Engineer I,0-1 years of experience.,Software Engineer,0,junior
+SDE-1 Backend,Build backend services in Java.,Software Engineer,0,junior
+Software Engineer Intern - Summer 2027,Internship.,Software Engineer,0,intern
+Associate Software Engineer,Entry-level role for freshers.,Software Engineer,0,fresher
+Graduate Engineer Trainee,For freshers from engineering colleges.,Software Engineer,0,fresher
+Junior Frontend Developer,React and TypeScript.,Software Engineer,0,junior
+"Principal Engineer, Distributed Systems",Lead architecture across the org.,Software Engineer,0,staff+
+Distinguished Engineer,Company-wide technical leadership.,Software Engineer,0,staff+
+Member of Technical Staff,Work on training infrastructure for frontier models.,Software Engineer,1,mid
+Member of Technical Staff - Inference,Optimise LLM inference with CUDA and Triton kernels.,AI Engineer,1,mid
+Senior Backend Engineer (Python),Django services. 5+ years of experience.,Software Engineer,0,senior
+Android Developer,Kotlin app development. 2-4 years experience.,Software Engineer,0,junior
+iOS Engineer,Swift and SwiftUI.,Software Engineer,0,mid
+Lead Software Engineer - Payments,Lead a squad.,Software Engineer,0,senior
+Computer Vision Engineer,Build perception models for robots.,ML Engineer,1,mid
+NLP Engineer,Build language models for Indic languages.,ML Engineer,1,mid
+MLOps Engineer,Deploy and monitor ML models.,ML Engineer,1,mid
+"Senior Software Engineer, ML Platform",Build ML training platform.,ML Engineer,1,senior
+"Software Engineer, AI Agents",Build agentic workflows with LLMs.,AI Engineer,1,mid
+LLM Inference Engineer,Optimise serving of LLMs.,AI Engineer,1,mid
+Prompt Engineer,Design and evaluate prompts.,AI Engineer,1,mid
+AI/ML Engineer - Fresher,Freshers with Python and ML basics.,AI Engineer,1,fresher
+Data Science Intern,Summer internship in analytics.,Data Scientist,1,intern
+Machine Learning Intern,Work on deep learning research.,ML Engineer,1,intern
+Area Collections Manager - Chennai,Manage collections agents.,Finance,0,senior
+Key Account Manager - Ads,Manage advertiser relationships.,Sales,0,senior
+Operations Executive,Run day-to-day operations.,Operations / Support,0,mid
+Customer Support Associate,Resolve customer queries.,Operations / Support,0,junior
+Warehouse Associate,Pick and pack orders.,Operations / Support,0,junior
+Executive Assistant to CEO,Calendar management.,Recruiting / People,0,mid
+Office Manager,Run our Bangalore office.,Operations / Support,0,mid
+Chief of Staff,Work with the CEO.,Recruiting / People,0,staff+
+Data Center Technician,Rack and stack servers.,Operations / Support,0,mid
+Technical Writer,Write developer documentation.,Solutions / Forward Deployed Engineer,0,mid
+Cloud Engineer,Manage GCP infrastructure.,DevOps / SRE / Infra,0,mid
+Network Engineer,Design data center networks.,DevOps / SRE / Infra,0,mid
+Database Administrator,PostgreSQL operations.,Data Engineer,0,mid
+Quantitative Researcher,Build trading signals.,Data Scientist,0,mid
+Robotics Engineer,Build manipulation systems.,Hardware / Embedded Engineer,0,mid
+"Senior Staff Software Engineer, Search",Lead search relevance.,Software Engineer,0,staff+
+Software Engineer III,6+ years building distributed systems.,Software Engineer,0,senior
+VP of Engineering,Lead all of engineering.,Engineering Manager,0,staff+
+Head of Product,Lead product strategy.,Product Manager,0,staff+
+Brand Designer,Visual identity.,Design,0,mid
+Partnerships Manager,Manage strategic partnerships.,Sales,0,mid

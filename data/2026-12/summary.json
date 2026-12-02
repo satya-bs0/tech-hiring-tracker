@@ -1,0 +1,1427 @@
+{
+  "month": "2026-12",
+  "snapshot_date": "2026-12-01",
+  "overall": {
+    "jobs": 23244,
+    "tech_jobs": 14317,
+    "ai_ml_jobs": 3071,
+    "pct_tech_of_all": 61.6,
+    "pct_ai_of_tech": 21.5,
+    "fresher_friendly_tech": 674,
+    "pct_fresher_friendly_tech": 4.7,
+    "fresher_friendly_ai": 211,
+    "pct_fresher_friendly_ai": 6.9,
+    "remote_jobs": 3711,
+    "pct_remote": 16.0,
+    "median_min_years_ai": 5.0,
+    "pct_salary_published": 8.6
+  },
+  "coverage": {
+    "companies_attempted": 56,
+    "companies_ok": 56,
+    "companies_empty": 0,
+    "companies_failed": 0,
+    "companies_unsupported": 28
+  },
+  "india_vs_us": {
+    "India": {
+      "jobs": 2513,
+      "tech_jobs": 1704,
+      "ai_ml_jobs": 270,
+      "pct_tech_of_all": 67.8,
+      "pct_ai_of_tech": 15.8,
+      "fresher_friendly_tech": 17,
+      "pct_fresher_friendly_tech": 1.0,
+      "fresher_friendly_ai": 4,
+      "pct_fresher_friendly_ai": 1.5,
+      "remote_jobs": 128,
+      "pct_remote": 5.1,
+      "median_min_years_ai": 5,
+      "pct_salary_published": 0.1
+    },
+    "United States": {
+      "jobs": 12794,
+      "tech_jobs": 8177,
+      "ai_ml_jobs": 1923,
+      "pct_tech_of_all": 63.9,
+      "pct_ai_of_tech": 23.5,
+      "fresher_friendly_tech": 263,
+      "pct_fresher_friendly_tech": 3.2,
+      "fresher_friendly_ai": 101,
+      "pct_fresher_friendly_ai": 5.3,
+      "remote_jobs": 2530,
+      "pct_remote": 19.8,
+      "median_min_years_ai": 5,
+      "pct_salary_published": 14.5
+    }
+  },
+  "india_remote_or_india": {
+    "jobs": 6096,
+    "tech_jobs": 3365,
+    "ai_ml_jobs": 639,
+    "pct_tech_of_all": 55.2,
+    "pct_ai_of_tech": 19.0,
+    "fresher_friendly_tech": 44,
+    "pct_fresher_friendly_tech": 1.3,
+    "fresher_friendly_ai": 12,
+    "pct_fresher_friendly_ai": 1.9,
+    "remote_jobs": 3711,
+    "pct_remote": 60.9,
+    "median_min_years_ai": 5.0,
+    "pct_salary_published": 19.2
+  },
+  "by_category": {
+    "AI & Dev Tools": {
+      "jobs": 5895,
+      "tech_jobs": 2807,
+      "ai_ml_jobs": 424,
+      "pct_tech_of_all": 47.6,
+      "pct_ai_of_tech": 15.1,
+      "fresher_friendly_tech": 76,
+      "pct_fresher_friendly_tech": 2.7,
+      "fresher_friendly_ai": 18,
+      "pct_fresher_friendly_ai": 4.2,
+      "remote_jobs": 2070,
+      "pct_remote": 35.1,
+      "median_min_years_ai": 5,
+      "pct_salary_published": 17.4
+    },
+    "AI Labs": {
+      "jobs": 2643,
+      "tech_jobs": 1410,
+      "ai_ml_jobs": 587,
+      "pct_tech_of_all": 53.3,
+      "pct_ai_of_tech": 41.6,
+      "fresher_friendly_tech": 31,
+      "pct_fresher_friendly_tech": 2.2,
+      "fresher_friendly_ai": 17,
+      "pct_fresher_friendly_ai": 2.9,
+      "remote_jobs": 1280,
+      "pct_remote": 48.4,
+      "median_min_years_ai": 5,
+      "pct_salary_published": 37.0
+    },
+    "Big Tech": {
+      "jobs": 14249,
+      "tech_jobs": 10022,
+      "ai_ml_jobs": 2037,
+      "pct_tech_of_all": 70.3,
+      "pct_ai_of_tech": 20.3,
+      "fresher_friendly_tech": 565,
+      "pct_fresher_friendly_tech": 5.6,
+      "fresher_friendly_ai": 176,
+      "pct_fresher_friendly_ai": 8.6,
+      "remote_jobs": 352,
+      "pct_remote": 2.5,
+      "median_min_years_ai": 5.0,
+      "pct_salary_published": 0.0
+    },
+    "Indian Product": {
+      "jobs": 457,
+      "tech_jobs": 78,
+      "ai_ml_jobs": 23,
+      "pct_tech_of_all": 17.1,
+      "pct_ai_of_tech": 29.5,
+      "fresher_friendly_tech": 2,
+      "pct_fresher_friendly_tech": 2.6,
+      "fresher_friendly_ai": 0,
+      "pct_fresher_friendly_ai": 0.0,
+      "remote_jobs": 9,
+      "pct_remote": 2.0,
+      "median_min_years_ai": 5.0,
+      "pct_salary_published": 0.4
+    }
+  },
+  "by_company": [
+    {
+      "company": "Amazon",
+      "jobs": 5675,
+      "tech": 5185,
+      "ai_ml": 1076,
+      "india": 601,
+      "india_tech": 553,
+      "india_ai_ml": 101,
+      "fresher_friendly_tech": 168,
+      "category": "Big Tech"
+    },
+    {
+      "company": "NVIDIA",
+      "jobs": 2638,
+      "tech": 2085,
+      "ai_ml": 560,
+      "india": 229,
+      "india_tech": 207,
+      "india_ai_ml": 28,
+      "fresher_friendly_tech": 222,
+      "category": "Big Tech"
+    },
+    {
+      "company": "Salesforce",
+      "jobs": 1564,
+      "tech": 438,
+      "ai_ml": 72,
+      "india": 110,
+      "india_tech": 30,
+      "india_ai_ml": 2,
+      "fresher_friendly_tech": 20,
+      "category": "Big Tech"
+    },
+    {
+      "company": "Cisco",
+      "jobs": 1322,
+      "tech": 928,
+      "ai_ml": 91,
+      "india": 352,
+      "india_tech": 309,
+      "india_ai_ml": 35,
+      "fresher_friendly_tech": 38,
+      "category": "Big Tech"
+    },
+    {
+      "company": "Intel",
+      "jobs": 918,
+      "tech": 689,
+      "ai_ml": 83,
+      "india": 109,
+      "india_tech": 103,
+      "india_ai_ml": 16,
+      "fresher_friendly_tech": 69,
+      "category": "Big Tech"
+    },
+    {
+      "company": "Databricks",
+      "jobs": 883,
+      "tech": 583,
+      "ai_ml": 78,
+      "india": 58,
+      "india_tech": 49,
+      "india_ai_ml": 8,
+      "fresher_friendly_tech": 11,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "OpenAI",
+      "jobs": 861,
+      "tech": 483,
+      "ai_ml": 164,
+      "india": 12,
+      "india_tech": 3,
+      "india_ai_ml": 2,
+      "fresher_friendly_tech": 1,
+      "category": "AI Labs"
+    },
+    {
+      "company": "Stripe",
+      "jobs": 764,
+      "tech": 239,
+      "ai_ml": 27,
+      "india": 47,
+      "india_tech": 15,
+      "india_ai_ml": 1,
+      "fresher_friendly_tech": 26,
+      "category": "Big Tech"
+    },
+    {
+      "company": "Anthropic",
+      "jobs": 630,
+      "tech": 313,
+      "ai_ml": 131,
+      "india": 7,
+      "india_tech": 5,
+      "india_ai_ml": 5,
+      "fresher_friendly_tech": 0,
+      "category": "AI Labs"
+    },
+    {
+      "company": "Cloudflare",
+      "jobs": 538,
+      "tech": 264,
+      "ai_ml": 65,
+      "india": 25,
+      "india_tech": 13,
+      "india_ai_ml": 1,
+      "fresher_friendly_tech": 3,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "Mastercard",
+      "jobs": 521,
+      "tech": 178,
+      "ai_ml": 22,
+      "india": 106,
+      "india_tech": 74,
+      "india_ai_ml": 6,
+      "fresher_friendly_tech": 0,
+      "category": "Big Tech"
+    },
+    {
+      "company": "MongoDB",
+      "jobs": 421,
+      "tech": 187,
+      "ai_ml": 13,
+      "india": 75,
+      "india_tech": 42,
+      "india_ai_ml": 7,
+      "fresher_friendly_tech": 5,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "PayPal",
+      "jobs": 390,
+      "tech": 119,
+      "ai_ml": 52,
+      "india": 31,
+      "india_tech": 20,
+      "india_ai_ml": 9,
+      "fresher_friendly_tech": 7,
+      "category": "Big Tech"
+    },
+    {
+      "company": "Datadog",
+      "jobs": 389,
+      "tech": 108,
+      "ai_ml": 16,
+      "india": 5,
+      "india_tech": 0,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 6,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "Snowflake",
+      "jobs": 382,
+      "tech": 214,
+      "ai_ml": 41,
+      "india": 10,
+      "india_tech": 7,
+      "india_ai_ml": 1,
+      "fresher_friendly_tech": 8,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "Harvey",
+      "jobs": 378,
+      "tech": 156,
+      "ai_ml": 25,
+      "india": 7,
+      "india_tech": 5,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 0,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "Elastic",
+      "jobs": 366,
+      "tech": 215,
+      "ai_ml": 17,
+      "india": 15,
+      "india_tech": 6,
+      "india_ai_ml": 1,
+      "fresher_friendly_tech": 1,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "Okta",
+      "jobs": 361,
+      "tech": 189,
+      "ai_ml": 13,
+      "india": 102,
+      "india_tech": 73,
+      "india_ai_ml": 3,
+      "fresher_friendly_tech": 0,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "Samsara",
+      "jobs": 306,
+      "tech": 93,
+      "ai_ml": 9,
+      "india": 5,
+      "india_tech": 5,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 3,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "Mistral AI",
+      "jobs": 278,
+      "tech": 162,
+      "ai_ml": 105,
+      "india": 2,
+      "india_tech": 2,
+      "india_ai_ml": 1,
+      "fresher_friendly_tech": 8,
+      "category": "AI Labs"
+    },
+    {
+      "company": "Adobe",
+      "jobs": 265,
+      "tech": 101,
+      "ai_ml": 33,
+      "india": 57,
+      "india_tech": 20,
+      "india_ai_ml": 4,
+      "fresher_friendly_tech": 14,
+      "category": "Big Tech"
+    },
+    {
+      "company": "Coinbase",
+      "jobs": 251,
+      "tech": 103,
+      "ai_ml": 21,
+      "india": 10,
+      "india_tech": 8,
+      "india_ai_ml": 2,
+      "fresher_friendly_tech": 7,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "GitLab",
+      "jobs": 241,
+      "tech": 103,
+      "ai_ml": 14,
+      "india": 30,
+      "india_tech": 23,
+      "india_ai_ml": 2,
+      "fresher_friendly_tech": 0,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "Sierra",
+      "jobs": 202,
+      "tech": 83,
+      "ai_ml": 3,
+      "india": 0,
+      "india_tech": 0,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 7,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "Airbnb",
+      "jobs": 192,
+      "tech": 60,
+      "ai_ml": 21,
+      "india": 9,
+      "india_tech": 2,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 1,
+      "category": "Big Tech"
+    },
+    {
+      "company": "Paytm",
+      "jobs": 191,
+      "tech": 10,
+      "ai_ml": 0,
+      "india": 185,
+      "india_tech": 9,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 0,
+      "category": "Indian Product"
+    },
+    {
+      "company": "Notion",
+      "jobs": 177,
+      "tech": 80,
+      "ai_ml": 6,
+      "india": 2,
+      "india_tech": 1,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 6,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "Scale AI",
+      "jobs": 159,
+      "tech": 83,
+      "ai_ml": 40,
+      "india": 1,
+      "india_tech": 1,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 7,
+      "category": "AI Labs"
+    },
+    {
+      "company": "Perplexity",
+      "jobs": 148,
+      "tech": 72,
+      "ai_ml": 19,
+      "india": 0,
+      "india_tech": 0,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 6,
+      "category": "AI Labs"
+    },
+    {
+      "company": "Figma",
+      "jobs": 138,
+      "tech": 50,
+      "ai_ml": 20,
+      "india": 2,
+      "india_tech": 0,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 8,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "Cognition",
+      "jobs": 119,
+      "tech": 39,
+      "ai_ml": 9,
+      "india": 3,
+      "india_tech": 2,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 0,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "Glean",
+      "jobs": 119,
+      "tech": 55,
+      "ai_ml": 13,
+      "india": 15,
+      "india_tech": 9,
+      "india_ai_ml": 2,
+      "fresher_friendly_tech": 0,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "Cohere",
+      "jobs": 118,
+      "tech": 54,
+      "ai_ml": 30,
+      "india": 0,
+      "india_tech": 0,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 2,
+      "category": "AI Labs"
+    },
+    {
+      "company": "Twilio",
+      "jobs": 114,
+      "tech": 45,
+      "ai_ml": 6,
+      "india": 16,
+      "india_tech": 12,
+      "india_ai_ml": 3,
+      "fresher_friendly_tech": 1,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "ElevenLabs",
+      "jobs": 106,
+      "tech": 38,
+      "ai_ml": 5,
+      "india": 7,
+      "india_tech": 3,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 0,
+      "category": "AI Labs"
+    },
+    {
+      "company": "Cerebras",
+      "jobs": 105,
+      "tech": 81,
+      "ai_ml": 28,
+      "india": 3,
+      "india_tech": 3,
+      "india_ai_ml": 1,
+      "fresher_friendly_tech": 5,
+      "category": "AI Labs"
+    },
+    {
+      "company": "Fireworks AI",
+      "jobs": 104,
+      "tech": 38,
+      "ai_ml": 20,
+      "india": 0,
+      "india_tech": 0,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 1,
+      "category": "AI Labs"
+    },
+    {
+      "company": "Mercor",
+      "jobs": 104,
+      "tech": 50,
+      "ai_ml": 26,
+      "india": 0,
+      "india_tech": 0,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 5,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "LangChain",
+      "jobs": 101,
+      "tech": 40,
+      "ai_ml": 11,
+      "india": 0,
+      "india_tech": 0,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 1,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "Decagon",
+      "jobs": 94,
+      "tech": 41,
+      "ai_ml": 7,
+      "india": 0,
+      "india_tech": 0,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 1,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "Lenskart",
+      "jobs": 86,
+      "tech": 25,
+      "ai_ml": 3,
+      "india": 74,
+      "india_tech": 25,
+      "india_ai_ml": 3,
+      "fresher_friendly_tech": 2,
+      "category": "Indian Product"
+    },
+    {
+      "company": "Vercel",
+      "jobs": 86,
+      "tech": 37,
+      "ai_ml": 4,
+      "india": 0,
+      "india_tech": 0,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 0,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "Together AI",
+      "jobs": 81,
+      "tech": 51,
+      "ai_ml": 36,
+      "india": 6,
+      "india_tech": 6,
+      "india_ai_ml": 5,
+      "fresher_friendly_tech": 1,
+      "category": "AI Labs"
+    },
+    {
+      "company": "Lovable",
+      "jobs": 78,
+      "tech": 41,
+      "ai_ml": 6,
+      "india": 0,
+      "india_tech": 0,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 0,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "InMobi",
+      "jobs": 65,
+      "tech": 16,
+      "ai_ml": 13,
+      "india": 40,
+      "india_tech": 12,
+      "india_ai_ml": 9,
+      "fresher_friendly_tech": 0,
+      "category": "Indian Product"
+    },
+    {
+      "company": "Meesho",
+      "jobs": 65,
+      "tech": 18,
+      "ai_ml": 5,
+      "india": 65,
+      "india_tech": 18,
+      "india_ai_ml": 5,
+      "fresher_friendly_tech": 0,
+      "category": "Indian Product"
+    },
+    {
+      "company": "Replit",
+      "jobs": 39,
+      "tech": 24,
+      "ai_ml": 1,
+      "india": 0,
+      "india_tech": 0,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 2,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "Sarvam AI",
+      "jobs": 38,
+      "tech": 23,
+      "ai_ml": 5,
+      "india": 38,
+      "india_tech": 23,
+      "india_ai_ml": 5,
+      "fresher_friendly_tech": 0,
+      "category": "AI Labs"
+    },
+    {
+      "company": "Razorpay",
+      "jobs": 21,
+      "tech": 4,
+      "ai_ml": 0,
+      "india": 17,
+      "india_tech": 2,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 0,
+      "category": "Indian Product"
+    },
+    {
+      "company": "CRED",
+      "jobs": 12,
+      "tech": 1,
+      "ai_ml": 0,
+      "india": 12,
+      "india_tech": 1,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 0,
+      "category": "Indian Product"
+    },
+    {
+      "company": "Groww",
+      "jobs": 9,
+      "tech": 0,
+      "ai_ml": 0,
+      "india": 9,
+      "india_tech": 0,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 0,
+      "category": "Indian Product"
+    },
+    {
+      "company": "Hugging Face",
+      "jobs": 9,
+      "tech": 8,
+      "ai_ml": 4,
+      "india": 0,
+      "india_tech": 0,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 0,
+      "category": "AI Labs"
+    },
+    {
+      "company": "Atlan",
+      "jobs": 8,
+      "tech": 4,
+      "ai_ml": 2,
+      "india": 4,
+      "india_tech": 3,
+      "india_ai_ml": 2,
+      "fresher_friendly_tech": 0,
+      "category": "Indian Product"
+    },
+    {
+      "company": "Pinecone",
+      "jobs": 8,
+      "tech": 7,
+      "ai_ml": 0,
+      "india": 0,
+      "india_tech": 0,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 1,
+      "category": "AI & Dev Tools"
+    },
+    {
+      "company": "Runway",
+      "jobs": 3,
+      "tech": 3,
+      "ai_ml": 0,
+      "india": 0,
+      "india_tech": 0,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 0,
+      "category": "AI Labs"
+    },
+    {
+      "company": "Stability AI",
+      "jobs": 3,
+      "tech": 1,
+      "ai_ml": 0,
+      "india": 0,
+      "india_tech": 0,
+      "india_ai_ml": 0,
+      "fresher_friendly_tech": 0,
+      "category": "AI Labs"
+    }
+  ],
+  "role_families_tech": [
+    {
+      "name": "Software Engineer",
+      "count": 6038
+    },
+    {
+      "name": "Solutions / Forward Deployed Engineer",
+      "count": 2300
+    },
+    {
+      "name": "Hardware / Embedded Engineer",
+      "count": 1499
+    },
+    {
+      "name": "AI Engineer",
+      "count": 970
+    },
+    {
+      "name": "Research Scientist",
+      "count": 740
+    },
+    {
+      "name": "DevOps / SRE / Infra",
+      "count": 626
+    },
+    {
+      "name": "Engineering Manager",
+      "count": 526
+    },
+    {
+      "name": "Security Engineer",
+      "count": 392
+    },
+    {
+      "name": "ML Engineer",
+      "count": 380
+    },
+    {
+      "name": "Data Analyst",
+      "count": 228
+    },
+    {
+      "name": "Data Engineer",
+      "count": 219
+    },
+    {
+      "name": "QA / Test Engineer",
+      "count": 206
+    },
+    {
+      "name": "Data Scientist",
+      "count": 193
+    }
+  ],
+  "role_families_all": [
+    {
+      "name": "Software Engineer",
+      "count": 6038
+    },
+    {
+      "name": "Sales",
+      "count": 3316
+    },
+    {
+      "name": "Solutions / Forward Deployed Engineer",
+      "count": 2300
+    },
+    {
+      "name": "Other",
+      "count": 1790
+    },
+    {
+      "name": "Hardware / Embedded Engineer",
+      "count": 1499
+    },
+    {
+      "name": "Operations / Support",
+      "count": 1046
+    },
+    {
+      "name": "AI Engineer",
+      "count": 970
+    },
+    {
+      "name": "Product Manager",
+      "count": 876
+    },
+    {
+      "name": "Research Scientist",
+      "count": 740
+    },
+    {
+      "name": "DevOps / SRE / Infra",
+      "count": 626
+    },
+    {
+      "name": "Marketing / Comms",
+      "count": 592
+    },
+    {
+      "name": "Engineering Manager",
+      "count": 526
+    },
+    {
+      "name": "Recruiting / People",
+      "count": 422
+    },
+    {
+      "name": "Security Engineer",
+      "count": 392
+    },
+    {
+      "name": "ML Engineer",
+      "count": 380
+    },
+    {
+      "name": "Legal",
+      "count": 349
+    },
+    {
+      "name": "Finance",
+      "count": 316
+    },
+    {
+      "name": "Data Analyst",
+      "count": 228
+    },
+    {
+      "name": "Design",
+      "count": 220
+    },
+    {
+      "name": "Data Engineer",
+      "count": 219
+    },
+    {
+      "name": "QA / Test Engineer",
+      "count": 206
+    },
+    {
+      "name": "Data Scientist",
+      "count": 193
+    }
+  ],
+  "seniority_tech": {
+    "intern": 449,
+    "fresher": 166,
+    "junior": 882,
+    "mid": 5711,
+    "senior": 5719,
+    "staff+": 1390
+  },
+  "seniority_ai": {
+    "intern": 172,
+    "fresher": 33,
+    "junior": 112,
+    "mid": 1194,
+    "senior": 1229,
+    "staff+": 331
+  },
+  "top_skills_tech": [
+    {
+      "name": "Python",
+      "count": 6311
+    },
+    {
+      "name": "AWS",
+      "count": 4968
+    },
+    {
+      "name": "Agents",
+      "count": 3778
+    },
+    {
+      "name": "System design",
+      "count": 3611
+    },
+    {
+      "name": "C++",
+      "count": 3443
+    },
+    {
+      "name": "Java",
+      "count": 3229
+    },
+    {
+      "name": "LLMs",
+      "count": 2613
+    },
+    {
+      "name": "CUDA / GPU",
+      "count": 2223
+    },
+    {
+      "name": "Linux",
+      "count": 2079
+    },
+    {
+      "name": "SQL",
+      "count": 1950
+    },
+    {
+      "name": "Git / CI-CD",
+      "count": 1801
+    },
+    {
+      "name": "Kubernetes",
+      "count": 1581
+    },
+    {
+      "name": "GCP",
+      "count": 1423
+    },
+    {
+      "name": "Azure",
+      "count": 1387
+    },
+    {
+      "name": "JavaScript",
+      "count": 1167
+    },
+    {
+      "name": "TypeScript",
+      "count": 1109
+    },
+    {
+      "name": "Statistics",
+      "count": 1094
+    },
+    {
+      "name": "REST / GraphQL",
+      "count": 1064
+    },
+    {
+      "name": "Rust",
+      "count": 915
+    },
+    {
+      "name": "Spark",
+      "count": 822
+    },
+    {
+      "name": "React",
+      "count": 780
+    },
+    {
+      "name": "A/B testing",
+      "count": 768
+    },
+    {
+      "name": "RAG",
+      "count": 754
+    },
+    {
+      "name": "Evaluation (evals)",
+      "count": 750
+    },
+    {
+      "name": "PyTorch",
+      "count": 700
+    }
+  ],
+  "top_skills_ai": [
+    {
+      "name": "Python",
+      "count": 1905
+    },
+    {
+      "name": "LLMs",
+      "count": 1495
+    },
+    {
+      "name": "Agents",
+      "count": 1327
+    },
+    {
+      "name": "C++",
+      "count": 958
+    },
+    {
+      "name": "AWS",
+      "count": 893
+    },
+    {
+      "name": "CUDA / GPU",
+      "count": 862
+    },
+    {
+      "name": "System design",
+      "count": 710
+    },
+    {
+      "name": "Java",
+      "count": 678
+    },
+    {
+      "name": "PyTorch",
+      "count": 632
+    },
+    {
+      "name": "Statistics",
+      "count": 496
+    },
+    {
+      "name": "Fine-tuning",
+      "count": 450
+    },
+    {
+      "name": "Evaluation (evals)",
+      "count": 432
+    },
+    {
+      "name": "RAG",
+      "count": 422
+    },
+    {
+      "name": "Reinforcement learning",
+      "count": 416
+    },
+    {
+      "name": "A/B testing",
+      "count": 400
+    },
+    {
+      "name": "SQL",
+      "count": 378
+    },
+    {
+      "name": "Kubernetes",
+      "count": 367
+    },
+    {
+      "name": "TensorFlow",
+      "count": 352
+    },
+    {
+      "name": "Linux",
+      "count": 336
+    },
+    {
+      "name": "Git / CI-CD",
+      "count": 308
+    },
+    {
+      "name": "GCP",
+      "count": 264
+    },
+    {
+      "name": "Spark",
+      "count": 262
+    },
+    {
+      "name": "Azure",
+      "count": 256
+    },
+    {
+      "name": "JavaScript",
+      "count": 236
+    },
+    {
+      "name": "Computer vision",
+      "count": 229
+    }
+  ],
+  "top_skills_india_ai": [
+    {
+      "name": "Python",
+      "count": 203
+    },
+    {
+      "name": "LLMs",
+      "count": 154
+    },
+    {
+      "name": "Agents",
+      "count": 120
+    },
+    {
+      "name": "Java",
+      "count": 107
+    },
+    {
+      "name": "C++",
+      "count": 105
+    },
+    {
+      "name": "Statistics",
+      "count": 76
+    },
+    {
+      "name": "AWS",
+      "count": 75
+    },
+    {
+      "name": "System design",
+      "count": 72
+    },
+    {
+      "name": "SQL",
+      "count": 67
+    },
+    {
+      "name": "RAG",
+      "count": 59
+    },
+    {
+      "name": "TensorFlow",
+      "count": 54
+    },
+    {
+      "name": "CUDA / GPU",
+      "count": 54
+    },
+    {
+      "name": "Azure",
+      "count": 53
+    },
+    {
+      "name": "GCP",
+      "count": 52
+    },
+    {
+      "name": "Kubernetes",
+      "count": 51
+    }
+  ],
+  "top_ai_hirers": [
+    {
+      "name": "Amazon",
+      "count": 1076
+    },
+    {
+      "name": "NVIDIA",
+      "count": 560
+    },
+    {
+      "name": "OpenAI",
+      "count": 164
+    },
+    {
+      "name": "Anthropic",
+      "count": 131
+    },
+    {
+      "name": "Mistral AI",
+      "count": 105
+    },
+    {
+      "name": "Cisco",
+      "count": 91
+    },
+    {
+      "name": "Intel",
+      "count": 83
+    },
+    {
+      "name": "Databricks",
+      "count": 78
+    },
+    {
+      "name": "Salesforce",
+      "count": 72
+    },
+    {
+      "name": "Cloudflare",
+      "count": 65
+    },
+    {
+      "name": "PayPal",
+      "count": 52
+    },
+    {
+      "name": "Snowflake",
+      "count": 41
+    },
+    {
+      "name": "Scale AI",
+      "count": 40
+    },
+    {
+      "name": "Together AI",
+      "count": 36
+    },
+    {
+      "name": "Adobe",
+      "count": 33
+    }
+  ],
+  "top_india_tech_hirers": [
+    {
+      "name": "Amazon",
+      "count": 553
+    },
+    {
+      "name": "Cisco",
+      "count": 309
+    },
+    {
+      "name": "NVIDIA",
+      "count": 207
+    },
+    {
+      "name": "Intel",
+      "count": 103
+    },
+    {
+      "name": "Mastercard",
+      "count": 74
+    },
+    {
+      "name": "Okta",
+      "count": 73
+    },
+    {
+      "name": "Databricks",
+      "count": 49
+    },
+    {
+      "name": "MongoDB",
+      "count": 42
+    },
+    {
+      "name": "Salesforce",
+      "count": 30
+    },
+    {
+      "name": "Lenskart",
+      "count": 25
+    },
+    {
+      "name": "GitLab",
+      "count": 23
+    },
+    {
+      "name": "Sarvam AI",
+      "count": 23
+    },
+    {
+      "name": "Adobe",
+      "count": 20
+    },
+    {
+      "name": "PayPal",
+      "count": 20
+    },
+    {
+      "name": "Meesho",
+      "count": 18
+    }
+  ],
+  "top_india_ai_hirers": [
+    {
+      "name": "Amazon",
+      "count": 101
+    },
+    {
+      "name": "Cisco",
+      "count": 35
+    },
+    {
+      "name": "NVIDIA",
+      "count": 28
+    },
+    {
+      "name": "Intel",
+      "count": 16
+    },
+    {
+      "name": "InMobi",
+      "count": 9
+    },
+    {
+      "name": "PayPal",
+      "count": 9
+    },
+    {
+      "name": "Databricks",
+      "count": 8
+    },
+    {
+      "name": "MongoDB",
+      "count": 7
+    },
+    {
+      "name": "Mastercard",
+      "count": 6
+    },
+    {
+      "name": "Anthropic",
+      "count": 5
+    },
+    {
+      "name": "Meesho",
+      "count": 5
+    },
+    {
+      "name": "Sarvam AI",
+      "count": 5
+    },
+    {
+      "name": "Together AI",
+      "count": 5
+    },
+    {
+      "name": "Adobe",
+      "count": 4
+    },
+    {
+      "name": "Lenskart",
+      "count": 3
+    }
+  ],
+  "top_countries": [
+    {
+      "name": "United States",
+      "count": 12794
+    },
+    {
+      "name": "India",
+      "count": 2513
+    },
+    {
+      "name": "United Kingdom",
+      "count": 1311
+    },
+    {
+      "name": "Canada",
+      "count": 878
+    },
+    {
+      "name": "Ireland",
+      "count": 725
+    },
+    {
+      "name": "Israel",
+      "count": 658
+    },
+    {
+      "name": "Japan",
+      "count": 521
+    },
+    {
+      "name": "Singapore",
+      "count": 508
+    },
+    {
+      "name": "France",
+      "count": 472
+    },
+    {
+      "name": "Germany",
+      "count": 451
+    },
+    {
+      "name": "Australia",
+      "count": 406
+    },
+    {
+      "name": "China",
+      "count": 365
+    },
+    {
+      "name": "Mexico",
+      "count": 324
+    },
+    {
+      "name": "Taiwan",
+      "count": 259
+    },
+    {
+      "name": "Netherlands",
+      "count": 220
+    }
+  ]
+}

@@ -1,0 +1,658 @@
+{
+  "month": "2026-12",
+  "snapshot_date": "2026-12-01",
+  "duration_seconds": 2602.3,
+  "total_jobs": 23244,
+  "llm_calls": 0,
+  "companies": [
+    {
+      "company": "Adobe",
+      "category": "Big Tech",
+      "ats": "workday",
+      "board": "adobe|adobe.wd5.myworkdayjobs.com|external_experienced",
+      "status": "ok",
+      "jobs": 265,
+      "note": "truncated: fetched 265 of 270 listed (max_jobs cap / API limit)",
+      "seconds": 142.8
+    },
+    {
+      "company": "Airbnb",
+      "category": "Big Tech",
+      "ats": "greenhouse",
+      "board": "airbnb",
+      "status": "ok",
+      "jobs": 192,
+      "seconds": 1.3
+    },
+    {
+      "company": "Amazon",
+      "category": "Big Tech",
+      "ats": "amazon",
+      "board": "",
+      "status": "ok",
+      "jobs": 5675,
+      "seconds": 77.3
+    },
+    {
+      "company": "Anthropic",
+      "category": "AI Labs",
+      "ats": "greenhouse",
+      "board": "anthropic",
+      "status": "ok",
+      "jobs": 630,
+      "seconds": 5.3
+    },
+    {
+      "company": "Atlan",
+      "category": "Indian Product",
+      "ats": "ashby",
+      "board": "atlan",
+      "status": "ok",
+      "jobs": 8,
+      "seconds": 0.0
+    },
+    {
+      "company": "Cerebras",
+      "category": "AI Labs",
+      "ats": "ashby",
+      "board": "cerebras",
+      "status": "ok",
+      "jobs": 105,
+      "seconds": 4.9
+    },
+    {
+      "company": "Cisco",
+      "category": "Big Tech",
+      "ats": "workday",
+      "board": "cisco|cisco.wd5.myworkdayjobs.com|cisco_careers",
+      "status": "ok",
+      "jobs": 1322,
+      "seconds": 1164.4
+    },
+    {
+      "company": "Cloudflare",
+      "category": "AI & Dev Tools",
+      "ats": "greenhouse",
+      "board": "cloudflare",
+      "status": "ok",
+      "jobs": 538,
+      "seconds": 1.0
+    },
+    {
+      "company": "Cognition",
+      "category": "AI & Dev Tools",
+      "ats": "ashby",
+      "board": "cognition",
+      "status": "ok",
+      "jobs": 119,
+      "seconds": 1.0
+    },
+    {
+      "company": "Cohere",
+      "category": "AI Labs",
+      "ats": "ashby",
+      "board": "cohere",
+      "status": "ok",
+      "jobs": 118,
+      "seconds": 6.4
+    },
+    {
+      "company": "Coinbase",
+      "category": "AI & Dev Tools",
+      "ats": "greenhouse",
+      "board": "coinbase",
+      "status": "ok",
+      "jobs": 251,
+      "seconds": 1.1
+    },
+    {
+      "company": "CRED",
+      "category": "Indian Product",
+      "ats": "lever",
+      "board": "cred",
+      "status": "ok",
+      "jobs": 12,
+      "seconds": 1.8
+    },
+    {
+      "company": "Databricks",
+      "category": "AI & Dev Tools",
+      "ats": "greenhouse",
+      "board": "databricks",
+      "status": "ok",
+      "jobs": 883,
+      "seconds": 1.0
+    },
+    {
+      "company": "Datadog",
+      "category": "AI & Dev Tools",
+      "ats": "greenhouse",
+      "board": "datadog",
+      "status": "ok",
+      "jobs": 389,
+      "seconds": 2.7
+    },
+    {
+      "company": "Decagon",
+      "category": "AI & Dev Tools",
+      "ats": "ashby",
+      "board": "decagon",
+      "status": "ok",
+      "jobs": 94,
+      "seconds": 1.2
+    },
+    {
+      "company": "Elastic",
+      "category": "AI & Dev Tools",
+      "ats": "greenhouse",
+      "board": "elastic",
+      "status": "ok",
+      "jobs": 366,
+      "seconds": 3.0
+    },
+    {
+      "company": "ElevenLabs",
+      "category": "AI Labs",
+      "ats": "ashby",
+      "board": "elevenlabs",
+      "status": "ok",
+      "jobs": 106,
+      "seconds": 4.1
+    },
+    {
+      "company": "Figma",
+      "category": "AI & Dev Tools",
+      "ats": "greenhouse",
+      "board": "figma",
+      "status": "ok",
+      "jobs": 138,
+      "seconds": 1.4
+    },
+    {
+      "company": "Fireworks AI",
+      "category": "AI Labs",
+      "ats": "ashby",
+      "board": "fireworks",
+      "status": "ok",
+      "jobs": 104,
+      "seconds": 7.0
+    },
+    {
+      "company": "GitLab",
+      "category": "AI & Dev Tools",
+      "ats": "greenhouse",
+      "board": "gitlab",
+      "status": "ok",
+      "jobs": 241,
+      "seconds": 0.5
+    },
+    {
+      "company": "Glean",
+      "category": "AI & Dev Tools",
+      "ats": "greenhouse",
+      "board": "gleanwork",
+      "status": "ok",
+      "jobs": 119,
+      "seconds": 0.5
+    },
+    {
+      "company": "Groww",
+      "category": "Indian Product",
+      "ats": "greenhouse",
+      "board": "groww",
+      "status": "ok",
+      "jobs": 9,
+      "seconds": 0.3
+    },
+    {
+      "company": "Harvey",
+      "category": "AI & Dev Tools",
+      "ats": "ashby",
+      "board": "harvey",
+      "status": "ok",
+      "jobs": 378,
+      "seconds": 0.9
+    },
+    {
+      "company": "Hugging Face",
+      "category": "AI Labs",
+      "ats": "workable",
+      "board": "huggingface",
+      "status": "ok",
+      "jobs": 9,
+      "seconds": 1.3
+    },
+    {
+      "company": "InMobi",
+      "category": "Indian Product",
+      "ats": "greenhouse",
+      "board": "inmobi",
+      "status": "ok",
+      "jobs": 65,
+      "seconds": 1.9
+    },
+    {
+      "company": "Intel",
+      "category": "Big Tech",
+      "ats": "workday",
+      "board": "intel|intel.wd1.myworkdayjobs.com|External",
+      "status": "ok",
+      "jobs": 918,
+      "note": "truncated: fetched 918 of 943 listed (max_jobs cap / API limit)",
+      "seconds": 845.9
+    },
+    {
+      "company": "LangChain",
+      "category": "AI & Dev Tools",
+      "ats": "ashby",
+      "board": "langchain",
+      "status": "ok",
+      "jobs": 101,
+      "seconds": 1.0
+    },
+    {
+      "company": "Lenskart",
+      "category": "Indian Product",
+      "ats": "recruitee",
+      "board": "lenskartcareers",
+      "status": "ok",
+      "jobs": 86,
+      "seconds": 6.1
+    },
+    {
+      "company": "Lovable",
+      "category": "AI & Dev Tools",
+      "ats": "ashby",
+      "board": "lovable",
+      "status": "ok",
+      "jobs": 78,
+      "seconds": 1.0
+    },
+    {
+      "company": "Mastercard",
+      "category": "Big Tech",
+      "ats": "workday",
+      "board": "mastercard|mastercard.wd1.myworkdayjobs.com|corporatecareers",
+      "status": "ok",
+      "jobs": 521,
+      "seconds": 272.0
+    },
+    {
+      "company": "Meesho",
+      "category": "Indian Product",
+      "ats": "lever",
+      "board": "meesho",
+      "status": "ok",
+      "jobs": 65,
+      "seconds": 2.4
+    },
+    {
+      "company": "Mercor",
+      "category": "AI & Dev Tools",
+      "ats": "ashby",
+      "board": "mercor",
+      "status": "ok",
+      "jobs": 104,
+      "seconds": 1.0
+    },
+    {
+      "company": "Mistral AI",
+      "category": "AI Labs",
+      "ats": "ashby",
+      "board": "mistral.ai",
+      "status": "ok",
+      "jobs": 278,
+      "seconds": 8.5
+    },
+    {
+      "company": "MongoDB",
+      "category": "AI & Dev Tools",
+      "ats": "greenhouse",
+      "board": "mongodb",
+      "status": "ok",
+      "jobs": 421,
+      "seconds": 0.7
+    },
+    {
+      "company": "Notion",
+      "category": "AI & Dev Tools",
+      "ats": "ashby",
+      "board": "notion",
+      "status": "ok",
+      "jobs": 177,
+      "seconds": 0.3
+    },
+    {
+      "company": "NVIDIA",
+      "category": "Big Tech",
+      "ats": "workday",
+      "board": "nvidia|nvidia.wd5.myworkdayjobs.com|NVIDIAExternalCareerSite",
+      "status": "ok",
+      "jobs": 2638,
+      "note": "truncated: fetched 2638 of 2673 listed (max_jobs cap / API limit)",
+      "seconds": 2475.1
+    },
+    {
+      "company": "Okta",
+      "category": "AI & Dev Tools",
+      "ats": "greenhouse",
+      "board": "okta",
+      "status": "ok",
+      "jobs": 361,
+      "seconds": 1.2
+    },
+    {
+      "company": "OpenAI",
+      "category": "AI Labs",
+      "ats": "ashby",
+      "board": "openai",
+      "status": "ok",
+      "jobs": 861,
+      "seconds": 4.7
+    },
+    {
+      "company": "PayPal",
+      "category": "Big Tech",
+      "ats": "workday",
+      "board": "paypal|paypal.wd1.myworkdayjobs.com|jobs",
+      "status": "ok",
+      "jobs": 390,
+      "seconds": 260.2
+    },
+    {
+      "company": "Paytm",
+      "category": "Indian Product",
+      "ats": "lever",
+      "board": "paytm",
+      "status": "ok",
+      "jobs": 191,
+      "seconds": 2.2
+    },
+    {
+      "company": "Perplexity",
+      "category": "AI Labs",
+      "ats": "ashby",
+      "board": "perplexity",
+      "status": "ok",
+      "jobs": 148,
+      "seconds": 7.4
+    },
+    {
+      "company": "Pinecone",
+      "category": "AI & Dev Tools",
+      "ats": "ashby",
+      "board": "pinecone",
+      "status": "ok",
+      "jobs": 8,
+      "seconds": 1.0
+    },
+    {
+      "company": "Razorpay",
+      "category": "Indian Product",
+      "ats": "greenhouse",
+      "board": "razorpaysoftwareprivatelimited",
+      "status": "ok",
+      "jobs": 21,
+      "seconds": 1.0
+    },
+    {
+      "company": "Replit",
+      "category": "AI & Dev Tools",
+      "ats": "ashby",
+      "board": "replit",
+      "status": "ok",
+      "jobs": 39,
+      "seconds": 0.7
+    },
+    {
+      "company": "Runway",
+      "category": "AI Labs",
+      "ats": "ashby",
+      "board": "runway",
+      "status": "ok",
+      "jobs": 3,
+      "seconds": 6.1
+    },
+    {
+      "company": "Salesforce",
+      "category": "Big Tech",
+      "ats": "workday",
+      "board": "salesforce|salesforce.wd12.myworkdayjobs.com|External_Career_Site",
+      "status": "ok",
+      "jobs": 1564,
+      "seconds": 936.1
+    },
+    {
+      "company": "Samsara",
+      "category": "AI & Dev Tools",
+      "ats": "greenhouse",
+      "board": "samsara",
+      "status": "ok",
+      "jobs": 306,
+      "seconds": 1.0
+    },
+    {
+      "company": "Sarvam AI",
+      "category": "AI Labs",
+      "ats": "ashby",
+      "board": "sarvam",
+      "status": "ok",
+      "jobs": 38,
+      "seconds": 5.5
+    },
+    {
+      "company": "Scale AI",
+      "category": "AI Labs",
+      "ats": "greenhouse",
+      "board": "scaleai",
+      "status": "ok",
+      "jobs": 159,
+      "seconds": 4.6
+    },
+    {
+      "company": "Sierra",
+      "category": "AI & Dev Tools",
+      "ats": "ashby",
+      "board": "sierra",
+      "status": "ok",
+      "jobs": 202,
+      "seconds": 0.9
+    },
+    {
+      "company": "Snowflake",
+      "category": "AI & Dev Tools",
+      "ats": "ashby",
+      "board": "snowflake",
+      "status": "ok",
+      "jobs": 382,
+      "seconds": 0.5
+    },
+    {
+      "company": "Stability AI",
+      "category": "AI Labs",
+      "ats": "greenhouse",
+      "board": "stabilityai",
+      "status": "ok",
+      "jobs": 3,
+      "seconds": 0.9
+    },
+    {
+      "company": "Stripe",
+      "category": "Big Tech",
+      "ats": "greenhouse",
+      "board": "stripe",
+      "status": "ok",
+      "jobs": 764,
+      "seconds": 1.7
+    },
+    {
+      "company": "Together AI",
+      "category": "AI Labs",
+      "ats": "greenhouse",
+      "board": "togetherai",
+      "status": "ok",
+      "jobs": 81,
+      "seconds": 5.4
+    },
+    {
+      "company": "Twilio",
+      "category": "AI & Dev Tools",
+      "ats": "greenhouse",
+      "board": "twilio",
+      "status": "ok",
+      "jobs": 114,
+      "seconds": 0.9
+    },
+    {
+      "company": "Vercel",
+      "category": "AI & Dev Tools",
+      "ats": "greenhouse",
+      "board": "vercel",
+      "status": "ok",
+      "jobs": 86,
+      "seconds": 0.3
+    }
+  ],
+  "unsupported": [
+    {
+      "company": "xAI",
+      "category": "AI Labs",
+      "reason": "No public ATS board found (custom portal or unlisted)"
+    },
+    {
+      "company": "Krutrim",
+      "category": "AI Labs",
+      "reason": "No public ATS board found (custom portal or unlisted)"
+    },
+    {
+      "company": "Groq",
+      "category": "AI Labs",
+      "reason": "No public ATS board found (custom portal or unlisted)"
+    },
+    {
+      "company": "Qualcomm",
+      "category": "Big Tech",
+      "reason": "Workday site id from public directory no longer valid; needs the current careers URL"
+    },
+    {
+      "company": "Dell",
+      "category": "Big Tech",
+      "reason": "Workday site id from public directory no longer valid; needs the current careers URL"
+    },
+    {
+      "company": "Uber",
+      "category": "Big Tech",
+      "reason": "No public ATS board found (custom portal or unlisted)"
+    },
+    {
+      "company": "Google",
+      "category": "Big Tech",
+      "reason": "No stable public JSON API (custom portal)"
+    },
+    {
+      "company": "Microsoft",
+      "category": "Big Tech",
+      "reason": "No stable public JSON API (custom portal)"
+    },
+    {
+      "company": "Meta",
+      "category": "Big Tech",
+      "reason": "GraphQL-only portal; not a stable public API"
+    },
+    {
+      "company": "Apple",
+      "category": "Big Tech",
+      "reason": "No stable public JSON API (custom portal)"
+    },
+    {
+      "company": "Cursor (Anysphere)",
+      "category": "AI & Dev Tools",
+      "reason": "No public ATS board found (custom portal or unlisted)"
+    },
+    {
+      "company": "Swiggy",
+      "category": "Indian Product",
+      "reason": "No public ATS board found (custom portal or unlisted)"
+    },
+    {
+      "company": "Zomato (Eternal)",
+      "category": "Indian Product",
+      "reason": "Custom careers portal; lever.co/eternal is an unrelated company"
+    },
+    {
+      "company": "Flipkart",
+      "category": "Indian Product",
+      "reason": "No public ATS board found (custom portal or unlisted)"
+    },
+    {
+      "company": "PhonePe",
+      "category": "Indian Product",
+      "reason": "No public ATS board found (custom portal or unlisted)"
+    },
+    {
+      "company": "Zepto",
+      "category": "Indian Product",
+      "reason": "No public ATS board found (custom portal or unlisted)"
+    },
+    {
+      "company": "Postman",
+      "category": "Indian Product",
+      "reason": "Workable board exists but lists 0 jobs (careers likely moved)"
+    },
+    {
+      "company": "Freshworks",
+      "category": "Indian Product",
+      "reason": "No public ATS board found (custom portal or unlisted)"
+    },
+    {
+      "company": "BrowserStack",
+      "category": "Indian Product",
+      "reason": "No public ATS board found (custom portal or unlisted)"
+    },
+    {
+      "company": "Zerodha",
+      "category": "Indian Product",
+      "reason": "No public ATS board found (custom portal or unlisted)"
+    },
+    {
+      "company": "Ola",
+      "category": "Indian Product",
+      "reason": "No public ATS board found (custom portal or unlisted)"
+    },
+    {
+      "company": "Dream11 (Dream Sports)",
+      "category": "Indian Product",
+      "reason": "No public ATS board found (custom portal or unlisted)"
+    },
+    {
+      "company": "Chargebee",
+      "category": "Indian Product",
+      "reason": "No public ATS board found (custom portal or unlisted)"
+    },
+    {
+      "company": "Accenture",
+      "category": "IT Services",
+      "reason": "~39,000 open postings; Workday's per-query caps make a complete monthly snapshot impractical (a partial one would skew India stats)"
+    },
+    {
+      "company": "TCS",
+      "category": "IT Services",
+      "reason": "Custom portal (iBegin); no public JSON API"
+    },
+    {
+      "company": "Infosys",
+      "category": "IT Services",
+      "reason": "Custom portal; no public JSON API"
+    },
+    {
+      "company": "Wipro",
+      "category": "IT Services",
+      "reason": "SuccessFactors portal; no stable public JSON API"
+    },
+    {
+      "company": "HCLTech",
+      "category": "IT Services",
+      "reason": "Custom portal; no public JSON API"
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+[
+  {
+    "company": "Mistral AI",
+    "configured": "auto:",
+    "status": "not found"
+  },
+  {
+    "company": "xAI",
+    "configured": "auto:",
+    "status": "not found"
+  },
+  {
+    "company": "Hugging Face",
+    "configured": "auto:",
+    "status": "detected",
+    "ats": "workable",
+    "board": "huggingface",
+    "jobs": 9,
+    "alternatives": [
+      {
+        "ats": "workable",
+        "board": "huggingface",
+        "jobs": 9
+      }
+    ]
+  },
+  {
+    "company": "Krutrim",
+    "configured": "auto:",
+    "status": "not found"
+  },
+  {
+    "company": "Runway",
+    "configured": "auto:",
+    "status": "detected",
+    "ats": "ashby",
+    "board": "runway",
+    "jobs": 3,
+    "alternatives": [
+      {
+        "ats": "ashby",
+        "board": "runway",
+        "jobs": 3
+      }
+    ]
+  },
+  {
+    "company": "Groq",
+    "configured": "auto:",
+    "status": "not found"
+  },
+  {
+    "company": "Fireworks AI",
+    "configured": "auto:",
+    "status": "detected",
+    "ats": "ashby",
+    "board": "fireworks",
+    "jobs": 104,
+    "alternatives": [
+      {
+        "ats": "ashby",
+        "board": "fireworks",
+        "jobs": 104
+      }
+    ]
+  },
+  {
+    "company": "Uber",
+    "configured": "auto:",
+    "status": "not found"
+  },
+  {
+    "company": "Cursor (Anysphere)",
+    "configured": "auto:",
+    "status": "not found"
+  },
+  {
+    "company": "Glean",
+    "configured": "auto:",
+    "status": "detected",
+    "ats": "greenhouse",
+    "board": "gleanwork",
+    "jobs": 119,
+    "alternatives": [
+      {
+        "ats": "greenhouse",
+        "board": "gleanwork",
+        "jobs": 119
+      }
+    ]
+  },
+  {
+    "company": "Razorpay",
+    "configured": "auto:",
+    "status": "detected",
+    "ats": "greenhouse",
+    "board": "razorpaysoftwareprivatelimited",
+    "jobs": 21,
+    "alternatives": [
+      {
+        "ats": "greenhouse",
+        "board": "razorpaysoftwareprivatelimited",
+        "jobs": 21
+      }
+    ]
+  },
+  {
+    "company": "Swiggy",
+    "configured": "auto:",
+    "status": "not found"
+  },
+  {
+    "company": "Zomato (Eternal)",
+    "configured": "auto:",
+    "status": "detected",
+    "ats": "lever",
+    "board": "eternal",
+    "jobs": 4,
+    "alternatives": [
+      {
+        "ats": "lever",
+        "board": "eternal",
+        "jobs": 4
+      }
+    ]
+  },
+  {
+    "company": "Flipkart",
+    "configured": "auto:",
+    "status": "not found"
+  },
+  {
+    "company": "PhonePe",
+    "configured": "auto:",
+    "status": "not found"
+  },
+  {
+    "company": "Zepto",
+    "configured": "auto:",
+    "status": "not found"
+  },
+  {
+    "company": "Postman",
+    "configured": "auto:",
+    "status": "not found"
+  },
+  {
+    "company": "Freshworks",
+    "configured": "auto:",
+    "status": "not found"
+  },
+  {
+    "company": "BrowserStack",
+    "configured": "auto:",
+    "status": "not found"
+  },
+  {
+    "company": "Zerodha",
+    "configured": "auto:",
+    "status": "not found"
+  },
+  {
+    "company": "Ola",
+    "configured": "auto:",
+    "status": "not found"
+  },
+  {
+    "company": "InMobi",
+    "configured": "auto:",
+    "status": "detected",
+    "ats": "greenhouse",
+    "board": "inmobi",
+    "jobs": 65,
+    "alternatives": [
+      {
+        "ats": "greenhouse",
+        "board": "inmobi",
+        "jobs": 65
+      },
+      {
+        "ats": "greenhouse",
+        "board": "glance",
+        "jobs": 22
+      }
+    ]
+  },
+  {
+    "company": "Dream11 (Dream Sports)",
+    "configured": "auto:",
+    "status": "not found"
+  },
+  {
+    "company": "Chargebee",
+    "configured": "auto:",
+    "status": "not found"
+  },
+  {
+    "company": "Atlan",
+    "configured": "auto:",
+    "status": "detected",
+    "ats": "ashby",
+    "board": "atlan",
+    "jobs": 8,
+    "alternatives": [
+      {
+        "ats": "ashby",
+        "board": "atlan",
+        "jobs": 8
+      }
+    ]
+  }
+]
