@@ -10,7 +10,6 @@ Every month, a GitHub Action fetches every open role from ~60 companies (AI labs
 
 The focus is **India and remote roles**, with global data kept for India vs US comparisons.
 
-Built by [@satyaexplains](https://instagram.com/satyaexplains), who teaches people how to become AI engineers.
 
 ## Latest numbers
 
