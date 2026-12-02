@@ -1,0 +1,136 @@
+# Companies tracked every month.
+#
+# ats: greenhouse | lever | ashby | workday | smartrecruiters | workable | recruitee | amazon
+#      auto        -> not yet detected; `jobtracker detect` probes candidate slugs
+#      unsupported -> no stable public JSON endpoint; listed in the README, never scraped
+# board: the board identifier for that ATS.
+#   workday boards are "tenant|host|site" (copy them from the careers URL)
+# options: per-fetcher settings (e.g. workday max_jobs / descriptions, amazon categories)
+
+companies:
+  # ---------------------------------------------------------------- AI labs
+  - {name: Anthropic, category: AI Labs, ats: greenhouse, board: anthropic, hq_country: US}
+  - {name: OpenAI, category: AI Labs, ats: ashby, board: openai, hq_country: US}
+  - {name: Cohere, category: AI Labs, ats: ashby, board: cohere, hq_country: CA}
+  - {name: Perplexity, category: AI Labs, ats: ashby, board: perplexity, hq_country: US}
+  - {name: Mistral AI, category: AI Labs, ats: ashby, board: mistral.ai, hq_country: FR}
+  - {name: xAI, category: AI Labs, ats: auto, hq_country: US, candidates: [xai, x-ai, xaicareers], notes: "No public ATS board found (custom portal or unlisted)"}
+  - {name: Scale AI, category: AI Labs, ats: greenhouse, board: scaleai, hq_country: US}
+  - {name: Together AI, category: AI Labs, ats: greenhouse, board: togetherai, hq_country: US}
+  - {name: Hugging Face, category: AI Labs, ats: workable, board: huggingface, hq_country: US}
+  - {name: ElevenLabs, category: AI Labs, ats: ashby, board: elevenlabs, hq_country: US}
+  - {name: Cerebras, category: AI Labs, ats: ashby, board: cerebras, hq_country: US}
+  - {name: Sarvam AI, category: AI Labs, ats: ashby, board: sarvam, hq_country: IN}
+  - {name: Krutrim, category: AI Labs, ats: auto, hq_country: IN, candidates: [krutrim, olakrutrim, ola-krutrim], notes: "No public ATS board found (custom portal or unlisted)"}
+  - {name: Runway, category: AI Labs, ats: ashby, board: runway, hq_country: US}
+  - {name: Stability AI, category: AI Labs, ats: greenhouse, board: stabilityai, hq_country: GB}
+  - {name: Groq, category: AI Labs, ats: auto, hq_country: US, candidates: [groq, groqinc], notes: "No public ATS board found (custom portal or unlisted)"}
+  - {name: Fireworks AI, category: AI Labs, ats: ashby, board: fireworks, hq_country: US}
+
+  # ---------------------------------------------------------------- Big Tech
+  - name: NVIDIA
+    category: Big Tech
+    ats: workday
+    board: "nvidia|nvidia.wd5.myworkdayjobs.com|NVIDIAExternalCareerSite"
+    hq_country: US
+    options: {max_jobs: 3000}
+  - name: Salesforce
+    category: Big Tech
+    ats: workday
+    board: "salesforce|salesforce.wd12.myworkdayjobs.com|External_Career_Site"
+    hq_country: US
+    options: {max_jobs: 3000}
+  - name: Adobe
+    category: Big Tech
+    ats: workday
+    board: "adobe|adobe.wd5.myworkdayjobs.com|external_experienced"
+    hq_country: US
+  - name: Intel
+    category: Big Tech
+    ats: workday
+    board: "intel|intel.wd1.myworkdayjobs.com|External"
+    hq_country: US
+  - {name: Cisco, category: Big Tech, ats: workday, board: "cisco|cisco.wd5.myworkdayjobs.com|cisco_careers", hq_country: US}
+  - {name: Qualcomm, category: Big Tech, ats: workday, board: "qualcomm|qualcomm.wd12.myworkdayjobs.com|external", hq_country: US, enabled: false, notes: "Workday site id from public directory no longer valid; needs the current careers URL"}
+  - {name: PayPal, category: Big Tech, ats: workday, board: "paypal|paypal.wd1.myworkdayjobs.com|jobs", hq_country: US}
+  - {name: Dell, category: Big Tech, ats: workday, board: "dell|dell.wd1.myworkdayjobs.com|external", hq_country: US, enabled: false, notes: "Workday site id from public directory no longer valid; needs the current careers URL"}
+  - {name: Mastercard, category: Big Tech, ats: workday, board: "mastercard|mastercard.wd1.myworkdayjobs.com|corporatecareers", hq_country: US}
+  - name: Amazon
+    category: Big Tech
+    ats: amazon
+    hq_country: US
+    notes: "amazon.jobs search API caps each query at 10k results; we fetch tech job categories only"
+    options:
+      categories: [software-development, machine-learning-science, data-science, solutions-architect,
+                   systems-quality-security-engineering, hardware-development, database-administration,
+                   business-intelligence, research-science]
+  - {name: Uber, category: Big Tech, ats: auto, hq_country: US, candidates: [uber, ubercareers], notes: "No public ATS board found (custom portal or unlisted)"}
+  - {name: Airbnb, category: Big Tech, ats: greenhouse, board: airbnb, hq_country: US}
+  - {name: Stripe, category: Big Tech, ats: greenhouse, board: stripe, hq_country: US}
+  - {name: Google, category: Big Tech, ats: unsupported, hq_country: US, notes: "No stable public JSON API (custom portal)"}
+  - {name: Microsoft, category: Big Tech, ats: unsupported, hq_country: US, notes: "No stable public JSON API (custom portal)"}
+  - {name: Meta, category: Big Tech, ats: unsupported, hq_country: US, notes: "GraphQL-only portal; not a stable public API"}
+  - {name: Apple, category: Big Tech, ats: unsupported, hq_country: US, notes: "No stable public JSON API (custom portal)"}
+
+  # ---------------------------------------------------------------- AI / dev-tool / infra startups & scale-ups
+  - {name: Databricks, category: AI & Dev Tools, ats: greenhouse, board: databricks, hq_country: US}
+  - {name: Snowflake, category: AI & Dev Tools, ats: ashby, board: snowflake, hq_country: US}
+  - {name: Figma, category: AI & Dev Tools, ats: greenhouse, board: figma, hq_country: US}
+  - {name: Notion, category: AI & Dev Tools, ats: ashby, board: notion, hq_country: US}
+  - {name: Vercel, category: AI & Dev Tools, ats: greenhouse, board: vercel, hq_country: US}
+  - {name: Replit, category: AI & Dev Tools, ats: ashby, board: replit, hq_country: US}
+  - {name: LangChain, category: AI & Dev Tools, ats: ashby, board: langchain, hq_country: US}
+  - {name: Pinecone, category: AI & Dev Tools, ats: ashby, board: pinecone, hq_country: US}
+  - {name: Cursor (Anysphere), category: AI & Dev Tools, ats: auto, hq_country: US, candidates: [cursor, anysphere], notes: "No public ATS board found (custom portal or unlisted)"}
+  - {name: Harvey, category: AI & Dev Tools, ats: ashby, board: harvey, hq_country: US}
+  - {name: Sierra, category: AI & Dev Tools, ats: ashby, board: sierra, hq_country: US}
+  - {name: Decagon, category: AI & Dev Tools, ats: ashby, board: decagon, hq_country: US}
+  - {name: Cognition, category: AI & Dev Tools, ats: ashby, board: cognition, hq_country: US}
+  - {name: Lovable, category: AI & Dev Tools, ats: ashby, board: lovable, hq_country: SE}
+  - {name: Mercor, category: AI & Dev Tools, ats: ashby, board: mercor, hq_country: US}
+  - {name: Glean, category: AI & Dev Tools, ats: greenhouse, board: gleanwork, hq_country: US}
+  - {name: Datadog, category: AI & Dev Tools, ats: greenhouse, board: datadog, hq_country: US}
+  - {name: Cloudflare, category: AI & Dev Tools, ats: greenhouse, board: cloudflare, hq_country: US}
+  - {name: MongoDB, category: AI & Dev Tools, ats: greenhouse, board: mongodb, hq_country: US}
+  - {name: Elastic, category: AI & Dev Tools, ats: greenhouse, board: elastic, hq_country: US}
+  - {name: GitLab, category: AI & Dev Tools, ats: greenhouse, board: gitlab, hq_country: US}
+  - {name: Twilio, category: AI & Dev Tools, ats: greenhouse, board: twilio, hq_country: US}
+  - {name: Okta, category: AI & Dev Tools, ats: greenhouse, board: okta, hq_country: US}
+  - {name: Coinbase, category: AI & Dev Tools, ats: greenhouse, board: coinbase, hq_country: US}
+  - {name: Samsara, category: AI & Dev Tools, ats: greenhouse, board: samsara, hq_country: US}
+
+  # ---------------------------------------------------------------- Indian product companies
+  - {name: CRED, category: Indian Product, ats: lever, board: cred, hq_country: IN}
+  - {name: Meesho, category: Indian Product, ats: lever, board: meesho, hq_country: IN}
+  - {name: Paytm, category: Indian Product, ats: lever, board: paytm, hq_country: IN}
+  - {name: Groww, category: Indian Product, ats: greenhouse, board: groww, hq_country: IN}
+  - {name: Razorpay, category: Indian Product, ats: greenhouse, board: razorpaysoftwareprivatelimited, hq_country: IN}
+  - {name: Swiggy, category: Indian Product, ats: auto, hq_country: IN, candidates: [swiggy, bundltechnologies, swiggycareers], notes: "No public ATS board found (custom portal or unlisted)"}
+  - {name: Zomato (Eternal), category: Indian Product, ats: unsupported, hq_country: IN, notes: "Custom careers portal; lever.co/eternal is an unrelated company"}
+  - {name: Flipkart, category: Indian Product, ats: auto, hq_country: IN, candidates: [flipkart, flipkartcareers], notes: "No public ATS board found (custom portal or unlisted)"}
+  - {name: PhonePe, category: Indian Product, ats: auto, hq_country: IN, candidates: [phonepe, phonepecareers, phonepe-private-limited], notes: "No public ATS board found (custom portal or unlisted)"}
+  - {name: Zepto, category: Indian Product, ats: auto, hq_country: IN, candidates: [zepto, zeptonow, kiranakart], notes: "No public ATS board found (custom portal or unlisted)"}
+  - {name: Postman, category: Indian Product, ats: workable, board: postman, hq_country: US, enabled: false, notes: "Workable board exists but lists 0 jobs (careers likely moved)"}
+  - {name: Freshworks, category: Indian Product, ats: auto, hq_country: IN, candidates: [freshworks, freshworksinc], notes: "No public ATS board found (custom portal or unlisted)"}
+  - {name: BrowserStack, category: Indian Product, ats: auto, hq_country: IN, candidates: [browserstack], notes: "No public ATS board found (custom portal or unlisted)"}
+  - {name: Zerodha, category: Indian Product, ats: auto, hq_country: IN, candidates: [zerodha], notes: "No public ATS board found (custom portal or unlisted)"}
+  - {name: Ola, category: Indian Product, ats: auto, hq_country: IN, candidates: [ola, olacabs, olaelectric, ola-electric], notes: "No public ATS board found (custom portal or unlisted)"}
+  - {name: InMobi, category: Indian Product, ats: greenhouse, board: inmobi, hq_country: IN}
+  - {name: Dream11 (Dream Sports), category: Indian Product, ats: auto, hq_country: IN, candidates: [dreamsports, dream11], notes: "No public ATS board found (custom portal or unlisted)"}
+  - {name: Chargebee, category: Indian Product, ats: auto, hq_country: IN, candidates: [chargebee], notes: "No public ATS board found (custom portal or unlisted)"}
+  - {name: Atlan, category: Indian Product, ats: ashby, board: atlan, hq_country: IN}
+  - {name: Lenskart, category: Indian Product, ats: recruitee, board: lenskartcareers, hq_country: IN}
+
+  # ---------------------------------------------------------------- IT services (India-heavy workforces)
+  - name: Accenture
+    category: IT Services
+    ats: workday
+    board: "accenture|accenture.wd103.myworkdayjobs.com|accenturecareers"
+    hq_country: IE
+    enabled: false
+    notes: "~39,000 open postings; Workday's per-query caps make a complete monthly snapshot impractical (a partial one would skew India stats)"
+    options: {max_jobs: 4000}
+  - {name: TCS, category: IT Services, ats: unsupported, hq_country: IN, notes: "Custom portal (iBegin); no public JSON API"}
+  - {name: Infosys, category: IT Services, ats: unsupported, hq_country: IN, notes: "Custom portal; no public JSON API"}
+  - {name: Wipro, category: IT Services, ats: unsupported, hq_country: IN, notes: "SuccessFactors portal; no stable public JSON API"}
+  - {name: HCLTech, category: IT Services, ats: unsupported, hq_country: IN, notes: "Custom portal; no public JSON API"}

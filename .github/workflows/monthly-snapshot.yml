@@ -1,0 +1,67 @@
+name: Monthly job snapshot
+
+on:
+  schedule:
+    - cron: "0 3 1 * *"   # 03:00 UTC on the 1st of every month
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Optional: space-separated company names to limit the run"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: monthly-snapshot
+  cancel-in-progress: false
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: uv pip install --system -e ".[dev,llm]"
+
+      - name: Tests
+        run: pytest -q
+
+      # Optional LLM refinement runs only if the ANTHROPIC_API_KEY secret exists.
+      # The cache keeps already-classified jobs from being sent again next month.
+      - name: Restore LLM classification cache
+        uses: actions/cache@v4
+        with:
+          path: data/cache
+          key: llm-cache-${{ github.run_id }}
+          restore-keys: llm-cache-
+
+      - name: Fetch, classify, summarise
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ONLY: ${{ github.event.inputs.only }}
+        run: |
+          if [ -n "$ONLY" ]; then
+            jobtracker run --only $ONLY
+          else
+            jobtracker run
+          fi
+
+      - name: Commit snapshot
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data README.md
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "data: monthly snapshot $(date -u +%Y-%m)"
+            git push
+          fi
